@@ -13,3 +13,4 @@ EXPOSE 8080
 
 # Start Tomcat in the foreground
 CMD ["catalina.sh", "run"]
+
