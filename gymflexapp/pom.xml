@@ -38,5 +38,19 @@
             </plugin>
         </plugins>
     </build>
+<distributionManagement>
 
+    <repository>
+        <id>nexus-releases</id>
+        <name>GymFlex Releases</name>
+        <url>http://54.206.108.90:8081/repository/maven-releases/</url>
+    </repository>
+
+    <snapshotRepository>
+        <id>nexus-snapshots</id>
+        <name>GymFlex Snapshots</name>
+        <url>http://54.206.108.90:8081/repository/maven-snapshots/</url>
+    </snapshotRepository>
+
+</distributionManagement>
 </project>
